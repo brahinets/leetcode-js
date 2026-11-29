@@ -787,6 +787,7 @@
 1. № [2071. Maximum Number of Tasks You Can Assign](solutions/2071.%20Maximum%20Number%20of%20Tasks%20You%20Can%20Assign/script.ts)
 1. № [2073. Time Needed to Buy Tickets](solutions/2073.%20Time%20Needed%20to%20Buy%20Tickets/script.ts)
 1. № [2075. Decode the Slanted Ciphertext](solutions/2075.%20Decode%20the%20Slanted%20Ciphertext/script.ts)
+1. № [2076. Process Restricted Friend Requests](solutions/2076.%20Process%20Restricted%20Friend%20Requests/script.ts)
 1. № [2078. Two Furthest Houses With Different Colors](solutions/2078.%20Two%20Furthest%20Houses%20With%20Different%20Colors/script.ts)
 1. № [2081. Sum of k-Mirror Numbers](solutions/2081.%20Sum%20of%20k-Mirror%20Numbers/script.ts)
 1. № [2089. Find Target Indices After Sorting Array](solutions/2089.%20Find%20Target%20Indices%20After%20Sorting%20Array/script.ts)
