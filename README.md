@@ -489,6 +489,7 @@
 1. № [1190. Reverse Substrings Between Each Pair of Parentheses](solutions/1190.%20Reverse%20Substrings%20Between%20Each%20Pair%20of%20Parentheses/script.ts)
 1. № [1200. Minimum Absolute Difference](solutions/1200.%20Minimum%20Absolute%20Difference/script.ts)
 1. № [1201. Ugly Number III](solutions/1201.%20Ugly%20Number%20III/script.ts)
+1. № [1202. Smallest String With Swaps](solutions/1202.%20Smallest%20String%20With%20Swaps/script.ts)
 1. № [1207. Unique Number of Occurrences](solutions/1207.%20Unique%20Number%20of%20Occurrences/script.ts)
 1. № [1208. Get Equal Substrings Within Budget](solutions/1208.%20Get%20Equal%20Substrings%20Within%20Budget/script.ts)
 1. № [1218. Longest Arithmetic Subsequence of Given Difference](solutions/1218.%20Longest%20Arithmetic%20Subsequence%20of%20Given%20Difference/script.ts)
