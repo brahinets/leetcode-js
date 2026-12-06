@@ -1,57 +1,32 @@
-export {validArrangement}
+export { validArrangement }
 
 function validArrangement(pairs: number[][]): number[][] {
-    const adjacencyMatrix: Map<number, number[]> = buildAdjacencyMatrix(pairs)
-    const outDegree: Map<number, number> = calculateOutDegree(pairs)
-    const inDegree: Map<number, number> = calculateInDegree(pairs)
-    const startNode: number = findStartNode(pairs, inDegree, outDegree)
+    const adjacency: Map<number, number[]> = new Map<number, number[]>()
+    const netDegree: Map<number, number> = new Map<number, number>()
 
-    const eulerPath: number[] = findEulerianPath(adjacencyMatrix, startNode)
+    for (const [start, end] of pairs) {
+        if (!adjacency.has(start)) {
+            adjacency.set(start, [])
+        }
+
+        adjacency.get(start)!.push(end)
+        netDegree.set(start, (netDegree.get(start) || 0) + 1)
+        netDegree.set(end, (netDegree.get(end) || 0) - 1)
+    }
+
+    const startNode: number = findStartNode(pairs, netDegree)
+
+    const eulerPath: number[] = findEulerianPath(adjacency, startNode)
 
     return constructResultPairs(eulerPath)
 }
 
-function buildAdjacencyMatrix(pairs: number[][]): Map<number, number[]> {
-    const adjacencyMatrix: Map<number, number[]> = new Map<number, number[]>()
-
-    for (const [start, end] of pairs) {
-        if (!adjacencyMatrix.has(start)) {
-            adjacencyMatrix.set(start, [])
-        }
-
-        adjacencyMatrix.get(start)!.push(end)
-    }
-
-    return adjacencyMatrix
-}
-
-function calculateOutDegree(pairs: number[][]): Map<number, number> {
-    const outDegree: Map<number, number> = new Map<number, number>()
-
-    for (const [start] of pairs) {
-        outDegree.set(start, (outDegree.get(start) || 0) + 1)
-    }
-
-    return outDegree
-}
-
-function calculateInDegree(pairs: number[][]): Map<number, number> {
-    const inDegree: Map<number, number> = new Map<number, number>()
-
-    for (const [, end] of pairs) {
-        inDegree.set(end, (inDegree.get(end) || 0) + 1)
-    }
-
-    return inDegree
-}
-
 function findStartNode(
     pairs: number[][],
-    inDegree: Map<number, number>,
-    outDegree: Map<number, number>
+    netDegree: Map<number, number>
 ): number {
-    for (const [node, outDeg] of outDegree) {
-        if (outDeg === (inDegree.get(node) || 0) + 1) {
+    for (const [node, degree] of netDegree) {
+        if (degree === 1) {
             return node
         }
     }
@@ -60,20 +35,21 @@ function findStartNode(
 }
 
 function findEulerianPath(
-    adjacencyMatrix: Map<number, number[]>,
+    adjacency: Map<number, number[]>,
     startNode: number
 ): number[] {
-    const nodeStack: number[] = []
+    const edgeIndex: Map<number, number> = new Map()
+    const nodeStack: number[] = [startNode]
     const path: number[] = []
-    nodeStack.push(startNode)
 
     while (nodeStack.length > 0) {
         const node: number = nodeStack[nodeStack.length - 1]
-        const neighbors: number[] = adjacencyMatrix.get(node) ?? []
+        const neighbors: number[] = adjacency.get(node) ?? []
+        const index: number = edgeIndex.get(node) ?? 0
 
-        if (neighbors && neighbors.length > 0) {
-            const nextNode: number = neighbors.shift()!
-            nodeStack.push(nextNode)
+        if (index < neighbors.length) {
+            edgeIndex.set(node, index + 1)
+            nodeStack.push(neighbors[index])
         } else {
             path.push(node)
             nodeStack.pop()
