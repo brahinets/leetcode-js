@@ -852,6 +852,7 @@
 1. № [2236. Root Equals Sum of Children](solutions/2236.%20Root%20Equals%20Sum%20of%20Children/script.ts)
 1. № [2243. Calculate Digit Sum of a String](solutions/2243.%20Calculate%20Digit%20Sum%20of%20a%20String/script.ts)
 1. № [2251. Number of Flowers in Full Bloom](solutions/2251.%20Number%20of%20Flowers%20in%20Full%20Bloom/script.ts)
+1. № [2256. Minimum Average Difference](solutions/2256.%20Minimum%20Average%20Difference/script.ts)
 1. № [2257. Count Unguarded Cells in the Grid](solutions/2257.%20Count%20Unguarded%20Cells%20in%20the%20Grid/script.ts)
 1. № [2264. Largest 3-Same-Digit Number in String](solutions/2264.%20Largest%203-Same-Digit%20Number%20in%20String/script.ts)
 1. № [2265. Count Nodes Equal to Average of Subtree](solutions/2265.%20Count%20Nodes%20Equal%20to%20Average%20of%20Subtree/script.ts)
