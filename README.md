@@ -863,6 +863,7 @@
 1. № [2285. Maximum Total Importance of Roads](solutions/2285.%20Maximum%20Total%20Importance%20of%20Roads/script.ts)
 1. № [2290. Minimum Obstacle Removal to Reach Corner](solutions/2290.%20Minimum%20Obstacle%20Removal%20to%20Reach%20Corner/script.ts)
 1. № [2294. Partition Array Such That Maximum Difference Is K](solutions/2294.%20Partition%20Array%20Such%20That%20Maximum%20Difference%20Is%20K/script.ts)
+1. № [2295. Replace Elements in an Array](solutions/2295.%20Replace%20Elements%20in%20an%20Array/script.ts)
 1. № [2300. Successful Pairs of Spells and Potions](solutions/2300.%20Successful%20Pairs%20of%20Spells%20and%20Potions/script.ts)
 1. № [2301. Match Substring After Replacement](solutions/2301.%20Match%20Substring%20After%20Replacement/script.ts)
 1. № [2302. Count Subarrays With Score Less Than K](solutions/2302.%20Count%20Subarrays%20With%20Score%20Less%20Than%20K/script.ts)
