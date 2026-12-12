@@ -1,8 +1,8 @@
-export { maximumProduct }
+export { maxProduct }
 
 const VALUE_LIMIT: number = 100000
 
-function maximumProduct(nums: number[]): number {
+function maxProduct(nums: number[]): number {
     let largestFirst: number = -Infinity
     let largestSecond: number = -Infinity
     let largestThird: number = -Infinity
