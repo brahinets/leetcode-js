@@ -711,6 +711,7 @@
 1. № [1829. Maximum XOR for Each Query](solutions/1829.%20Maximum%20XOR%20for%20Each%20Query/script.ts)
 1. № [1833. Maximum Ice Cream Bars](solutions/1833.%20Maximum%20Ice%20Cream%20Bars/script.ts)
 1. № [1838. Frequency of the Most Frequent Element](solutions/1838.%20Frequency%20of%20the%20Most%20Frequent%20Element/script.ts)
+1. № [1844. Replace All Digits with Characters](solutions/1844.%20Replace%20All%20Digits%20with%20Characters/script.ts)
 1. № [1845. Seat Reservation Manager](solutions/1845.%20Seat%20Reservation%20Manager/script.ts)
 1. № [1846. Maximum Element After Decreasing and Rearranging](solutions/1846.%20Maximum%20Element%20After%20Decreasing%20and%20Rearranging/script.ts)
 1. № [1848. Minimum Distance to the Target Element](solutions/1848.%20Minimum%20Distance%20to%20the%20Target%20Element/script.ts)
