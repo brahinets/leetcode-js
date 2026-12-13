@@ -1,4 +1,4 @@
-# 1539. K-th Missing Positive Number
+# 1539. Kth Missing Positive Number
 
 ## Easy
 

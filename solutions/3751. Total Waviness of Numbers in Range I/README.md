@@ -1,4 +1,4 @@
-# Total Waviness of Numbers in Range I
+# 3751. Total Waviness of Numbers in Range I
 
 ## Medium
 

@@ -1,5 +1,6 @@
-# Medium
+# 148. Sort List
 
+## Medium
 ## Topics
 
 Given the `head` of a linked list, return the list after sorting it in ascending order.

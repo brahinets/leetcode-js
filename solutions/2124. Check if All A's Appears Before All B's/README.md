@@ -1,4 +1,4 @@
-# Check if All A's Appears Before All B's
+# 2124. Check if All A's Appears Before All B's
 
 ## Easy
 

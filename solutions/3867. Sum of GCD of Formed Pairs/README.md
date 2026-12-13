@@ -1,4 +1,4 @@
-# Sum of GCD of Formed Pairs
+# 3867. Sum of GCD of Formed Pairs
 
 ## Medium
 

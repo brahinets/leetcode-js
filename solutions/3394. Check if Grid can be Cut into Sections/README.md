@@ -1,4 +1,4 @@
-3394. Check if Grid can be Cut into Sections
+# 3394. Check if Grid can be Cut into Sections
       Medium
       Topics
       Companies

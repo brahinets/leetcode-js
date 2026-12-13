@@ -1,4 +1,4 @@
-# Concatenate Non-Zero Digits and Multiply by Sum II
+# 3756. Concatenate Non-Zero Digits and Multiply by Sum II
 
 ## Medium
 

@@ -1,4 +1,4 @@
-# Greatest Sum Divisible by Three
+# 1262. Greatest Sum Divisible by Three
 
 ## Medium
 
