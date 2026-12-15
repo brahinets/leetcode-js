@@ -1062,6 +1062,7 @@
 1. № [3024. Type of Triangle](solutions/3024.%20Type%20of%20Triangle/script.ts)
 1. № [3025. Find the Number of Ways to Place People I](solutions/3025.%20Find%20the%20Number%20of%20Ways%20to%20Place%20People%20I/script.ts)
 1. № [3027. Find the Number of Ways to Place People II](solutions/3027.%20Find%20the%20Number%20of%20Ways%20to%20Place%20People%20II/script.ts)
+1. № [3041. Maximize Consecutive Elements in an Array After Modification](solutions/3041.%20Maximize%20Consecutive%20Elements%20in%20an%20Array%20After%20Modification/script.ts)
 1. № [3042. Count Prefix and Suffix Pairs I](solutions/3042.%20Count%20Prefix%20and%20Suffix%20Pairs%20I/script.ts)
 1. № [3043. Find the Length of the Longest Common Prefix](solutions/3043.%20Find%20the%20Length%20of%20the%20Longest%20Common%20Prefix/script.ts)
 1. № [3047. Find the Largest Area of Square Inside Two Rectangles](solutions/3047.%20Find%20the%20Largest%20Area%20of%20Square%20Inside%20Two%20Rectangles/script.ts)
