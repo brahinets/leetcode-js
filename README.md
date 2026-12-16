@@ -1274,6 +1274,7 @@
 1. № [3734. Lexicographically Smallest Palindromic Permutation Greater Than Target](solutions/3734.%20Lexicographically%20Smallest%20Palindromic%20Permutation%20Greater%20Than%20Target/script.ts)
 1. № [3736. Minimum Moves to Equal Array Elements III](solutions/3736.%20Minimum%20Moves%20to%20Equal%20Array%20Elements%20III/script.ts)
 1. № [3737. Count Subarrays With Majority Element I](solutions/3737.%20Count%20Subarrays%20With%20Majority%20Element%20I/script.ts)
+1. № [3738. Longest Non-Decreasing Subarray After Replacing at Most One Element](solutions/3738.%20Longest%20Non-Decreasing%20Subarray%20After%20Replacing%20at%20Most%20One%20Element/script.ts)
 1. № [3739. Count Subarrays With Majority Element II](solutions/3739.%20Count%20Subarrays%20With%20Majority%20Element%20II/script.ts)
 1. № [3740. Minimum Distance Between Three Equal Elements I](solutions/3740.%20Minimum%20Distance%20Between%20Three%20Equal%20Elements%20I/script.ts)
 1. № [3741. Minimum Distance Between Three Equal Elements II](solutions/3741.%20Minimum%20Distance%20Between%20Three%20Equal%20Elements%20II/script.ts)
