@@ -753,6 +753,7 @@
 1. № [1945. Sum of Digits of String After Convert](solutions/1945.%20Sum%20of%20Digits%20of%20String%20After%20Convert/script.ts)
 1. № [1948. Delete Duplicate Folders in System](solutions/1948.%20Delete%20Duplicate%20Folders%20in%20System/script.ts)
 1. № [1957. Delete Characters to Make Fancy String](solutions/1957.%20Delete%20Characters%20to%20Make%20Fancy%20String/script.ts)
+1. № [1961. Check If String Is a Prefix of Array](solutions/1961.%20Check%20If%20String%20Is%20a%20Prefix%20of%20Array/script.ts)
 1. № [1963. Minimum Number of Swaps to Make the String Balanced](solutions/1963.%20Minimum%20Number%20of%20Swaps%20to%20Make%20the%20String%20Balanced/script.ts)
 1. № [1967. Number of Strings That Appear as Substrings in Word](solutions/1967.%20Number%20of%20Strings%20That%20Appear%20as%20Substrings%20in%20Word/script.ts)
 1. № [1968. Maximum Building Height](solutions/1968.%20Maximum%20Building%20Height/script.ts)
