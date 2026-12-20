@@ -1318,5 +1318,6 @@
 1. № [4139. Longest Subsequence With Prime Differences I](solutions/4139.%20Longest%20Subsequence%20With%20Prime%20Differences%20I/script.ts)
 1. № [4140. Count Pairs With Equal Digit Sum and Index Gap](solutions/4140.%20Count%20Pairs%20With%20Equal%20Digit%20Sum%20and%20Index%20Gap/script.ts)
 1. № [4141. Longest Subsequence With Prime Differences II](solutions/4141.%20Longest%20Subsequence%20With%20Prime%20Differences%20II/script.ts)
+1. № [4142. Smallest Balanced Split Queries](solutions/4142.%20Smallest%20Balanced%20Split%20Queries/script.ts)
 
 </details>
