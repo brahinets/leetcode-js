@@ -1315,5 +1315,6 @@
 1. № [3970. Shortest Path With At Most K Consecutive Identical Characters](solutions/3970.%20Shortest%20Path%20With%20At%20Most%20K%20Consecutive%20Identical%20Characters/script.ts)
 1. № [3983. Subsequence After One Replacement](solutions/3983.%20Subsequence%20After%20One%20Replacement/script.ts)
 1. № [4092. Binary Digit Score](solutions/4092.%20Binary%20Digit%20Score/script.ts)
+1. № [4139. Longest Subsequence With Prime Differences I](solutions/4139.%20Longest%20Subsequence%20With%20Prime%20Differences%20I/script.ts)
 
 </details>
