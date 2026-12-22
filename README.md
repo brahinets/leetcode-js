@@ -1220,6 +1220,7 @@
 1. № [3539. Find Sum of Array Product of Magical Sequences](solutions/3539.%20Find%20Sum%20of%20Array%20Product%20of%20Magical%20Sequences/script.ts)
 1. № [3541. Find Most Frequent Vowel and Consonant](solutions/3541.%20Find%20Most%20Frequent%20Vowel%20and%20Consonant/script.ts)
 1. № [3542. Minimum Operations to Convert All Elements to Zero](solutions/3542.%20Minimum%20Operations%20to%20Convert%20All%20Elements%20to%20Zero/script.ts)
+1. № [3545. Minimum Deletions for At Most K Distinct Characters](solutions/3545.%20Minimum%20Deletions%20for%20At%20Most%20K%20Distinct%20Characters/script.ts)
 1. № [3546. Equal Sum Grid Partition I](solutions/3546.%20Equal%20Sum%20Grid%20Partition%20I/script.ts)
 1. № [3548. Equal Sum Grid Partition II](solutions/3548.%20Equal%20Sum%20Grid%20Partition%20II/script.ts)
 1. № [3550. Smallest Index With Digit Sum Equal to Index](solutions/3550.%20Smallest%20Index%20With%20Digit%20Sum%20Equal%20to%20Index/script.ts)
