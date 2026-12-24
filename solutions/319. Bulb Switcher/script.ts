@@ -11,13 +11,6 @@ function bulbSwitch(n: number): number {
     return on
 }
 
-/**
- * Number has odd number of divisors if and only if it is a perfect square, because each divisor less than the
- * square root of the number corresponds to a divisor greater than the square root of the number.
- *
- * @param bulb - bulb index, starting from 1
- * @return end state of bulb
- */
 function isOn(bulb: number): boolean {
     return Math.floor(Math.sqrt(bulb)) * Math.floor(Math.sqrt(bulb)) === bulb
 }
