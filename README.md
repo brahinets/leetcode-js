@@ -315,6 +315,7 @@
 1. № [661. Image Smoother](solutions/661.%20Image%20Smoother/script.ts)
 1. № [664. Strange Printer](solutions/664.%20Strange%20Printer/script.ts)
 1. № [670. Maximum Swap](solutions/670.%20Maximum%20Swap/script.ts)
+1. № [672. Bulb Switcher II](solutions/672.%20Bulb%20Switcher%20II/script.ts)
 1. № [678. Valid Parenthesis String](solutions/678.%20Valid%20Parenthesis%20String/script.ts)
 1. № [679. 24 Game](solutions/679.%2024%20Game/script.ts)
 1. № [684. Redundant Connection](solutions/684.%20Redundant%20Connection/script.ts)
