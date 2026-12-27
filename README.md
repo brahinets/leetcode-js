@@ -1307,6 +1307,7 @@
 1. № [3884. First Matching Character From Both Ends](solutions/3884.%20First%20Matching%20Character%20From%20Both%20Ends/script.ts)
 1. № [3884. Minimum Absolute Difference in Sliding Submatrix](solutions/3884.%20Minimum%20Absolute%20Difference%20in%20Sliding%20Submatrix/script.ts)
 1. № [3886. Sum of Sortable Integers](solutions/3886.%20Sum%20of%20Sortable%20Integers/script.ts)
+1. № [3894. Traffic Signal Color](solutions/3894.%20Traffic%20Signal%20Color/script.ts)
 1. № [3902. Maximize Spanning Tree Stability with Upgrades](solutions/3902.%20Maximize%20Spanning%20Tree%20Stability%20with%20Upgrades/script.ts)
 2. № [3903. Smallest Stable Index I](solutions/3903.%20Smallest%20Stable%20Index%20I/script.ts)
 3. № [3904. Smallest Stable Index II](solutions/3904.%20Smallest%20Stable%20Index%20II/script.ts)
