@@ -63,7 +63,7 @@ describe('3902. Maximize Spanning Tree Stability with Upgrades', (): void => {
         // For mid=5: use 0-1 free, use 0-2 free → connected, upgrades=0 ≤ 1. Stable=5
         // For mid=6: use 0-2 free. Need 0-1 or 1-2: 0-1 (5*2=10≥6) upgrade, 1-2 (2*2=4<6) unusable
         //   union(0,2) free; union(0,1) upgrade → all connected, upgrades=1 ≤ 1. Stable=6
-        // For mid=7: 0-2 free (6<7? no, 6<7, 6*2=12≥7 → upgrade), 0-1 (5*2=10≥7 → upgrade)
+        // For mid=7: 0-2 free (6<7, 6*2=12≥7 → upgrade), 0-1 (5*2=10≥7 → upgrade)
         //   need 2 upgrades but k=1 → fail. Answer=6
         expect(
             maxStability(

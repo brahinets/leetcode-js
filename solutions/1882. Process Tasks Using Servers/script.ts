@@ -27,12 +27,11 @@ function assignTasks(servers: number[], tasks: number[]): number[] {
     let currentTime: number = 0
     const result: number[] = []
 
-    // Move every server that has finished its task from busy back to idle
     const release: () => void = (): void => {
         while (!busy.isEmpty()) {
             const entry: BusyServer = busy.dequeue()!
             if (entry[0] > currentTime) {
-                busy.enqueue(entry) // not finished yet — put it back and stop
+                busy.enqueue(entry)
                 break
             }
             idle.enqueue([servers[entry[1]], entry[1]])

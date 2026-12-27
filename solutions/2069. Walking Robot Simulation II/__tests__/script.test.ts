@@ -48,7 +48,7 @@ describe('2069. Walking Robot Simulation II', (): void => {
 
     it('wraps full perimeter back to origin facing South', (): void => {
         const robot = new Robot(6, 3)
-        const perimeter = 2 * (6 - 1) + 2 * (3 - 1) // 14
+        const perimeter = 2 * (6 - 1) + 2 * (3 - 1)
         robot.step(perimeter)
         expect(robot.getPos()).toEqual([0, 0])
         expect(robot.getDir()).toBe('South')
@@ -56,7 +56,7 @@ describe('2069. Walking Robot Simulation II', (): void => {
 
     it('handles large step count by using modulo', (): void => {
         const robot = new Robot(6, 3)
-        const perimeter = 2 * (6 - 1) + 2 * (3 - 1) // 14
+        const perimeter = 2 * (6 - 1) + 2 * (3 - 1)
         robot.step(perimeter + 2)
         expect(robot.getPos()).toEqual([2, 0])
         expect(robot.getDir()).toBe('East')
@@ -64,7 +64,6 @@ describe('2069. Walking Robot Simulation II', (): void => {
 
     it('traverses West segment correctly', (): void => {
         const robot = new Robot(6, 3)
-        // index 9 = (3,2) West
         robot.step(9)
         expect(robot.getPos()).toEqual([3, 2])
         expect(robot.getDir()).toBe('West')

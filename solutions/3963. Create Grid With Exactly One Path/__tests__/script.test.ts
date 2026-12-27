@@ -29,86 +29,65 @@ function countPaths(grid: string[]): number {
 
 describe('3963. Create Grid With Exactly One Path', (): void => {
     it('rectangular grid with more columns than rows', (): void => {
-        // Arrange
         const m: number = 2
         const n: number = 3
 
-        // Act
         const result: string[] = createGrid(m, n)
 
-        // Assert
         expect(countPaths(result)).toBe(1)
     })
 
     it('square grid', (): void => {
-        // Arrange
         const m: number = 3
         const n: number = 3
 
-        // Act
         const result: string[] = createGrid(m, n)
 
-        // Assert
         expect(countPaths(result)).toBe(1)
     })
 
     it('single row', (): void => {
-        // Arrange
         const m: number = 1
         const n: number = 4
 
-        // Act
         const result: string[] = createGrid(m, n)
 
-        // Assert
         expect(result).toEqual(['....'])
     })
 
     it('single column', (): void => {
-        // Arrange
         const m: number = 4
         const n: number = 1
 
-        // Act
         const result: string[] = createGrid(m, n)
 
-        // Assert
         expect(result).toEqual(['.', '.', '.', '.'])
     })
 
     it('single cell', (): void => {
-        // Arrange
         const m: number = 1
         const n: number = 1
 
-        // Act
         const result: string[] = createGrid(m, n)
 
-        // Assert
         expect(result).toEqual(['.'])
     })
 
     it('more rows than columns', (): void => {
-        // Arrange
         const m: number = 7
         const n: number = 2
 
-        // Act
         const result: string[] = createGrid(m, n)
 
-        // Assert
         expect(countPaths(result)).toBe(1)
     })
 
     it('maximum size grid', (): void => {
-        // Arrange
         const m: number = 25
         const n: number = 25
 
-        // Act
         const result: string[] = createGrid(m, n)
 
-        // Assert
         expect(countPaths(result)).toBe(1)
     })
 })

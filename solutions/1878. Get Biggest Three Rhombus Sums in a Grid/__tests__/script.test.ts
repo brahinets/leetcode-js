@@ -32,7 +32,6 @@ describe('1878. Get Biggest Three Rhombus Sums in a Grid', (): void => {
     })
 
     it('distinct sums only without duplicates', (): void => {
-        // All cells equal — only one distinct rhombus sum exists
         expect(
             getBiggestThree([
                 [1, 1, 1],

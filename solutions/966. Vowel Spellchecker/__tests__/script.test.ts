@@ -35,9 +35,4 @@ describe('966. Vowel Spellchecker', (): void => {
     it('One', (): void => {
         expect(spellchecker(['yellow'], ['YellOw'])).toEqual(['yellow'])
     })
-
-    // it('Three', (): void => {
-    //     expect(spellchecker([3, 3], 6))
-    //         .toEqual([0, 1])
-    // })
 })
