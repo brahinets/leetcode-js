@@ -1317,6 +1317,7 @@
 1. № [3946. Maximum Number of Items From Sale I](solutions/3946.%20Maximum%20Number%20of%20Items%20From%20Sale%20I/script.ts)
 1. № [3947. Maximum Number of Items From Sale II](solutions/3947.%20Maximum%20Number%20of%20Items%20From%20Sale%20II/script.ts)
 4. № [3963. Create Grid With Exactly One Path](solutions/3963.%20Create%20Grid%20With%20Exactly%20One%20Path/script.ts)
+1. № [3964. Minimum Lights to Illuminate a Road](solutions/3964.%20Minimum%20Lights%20to%20Illuminate%20a%20Road/script.ts)
 4. № [3967. Earliest Finish Time for Land and Water Rides II](solutions/3967.%20Earliest%20Finish%20Time%20for%20Land%20and%20Water%20Rides%20II/script.ts)
 1. № [3970. Shortest Path With At Most K Consecutive Identical Characters](solutions/3970.%20Shortest%20Path%20With%20At%20Most%20K%20Consecutive%20Identical%20Characters/script.ts)
 1. № [3983. Subsequence After One Replacement](solutions/3983.%20Subsequence%20After%20One%20Replacement/script.ts)
