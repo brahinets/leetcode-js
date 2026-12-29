@@ -1215,6 +1215,7 @@
 1. № [3518. Smallest Palindromic Rearrangement II](solutions/3518.%20Smallest%20Palindromic%20Rearrangement%20II/script.ts)
 1. № [3524. Find X Value of Array I](solutions/3524.%20Find%20X%20Value%20of%20Array%20I/script.ts)
 1. № [3525. Find X Value of Array II](solutions/3525.%20Find%20X%20Value%20of%20Array%20II/script.ts)
+1. № [3530. Maximum Profit from Valid Topological Order in DAG](solutions/3530.%20Maximum%20Profit%20from%20Valid%20Topological%20Order%20in%20DAG/script.ts)
 1. № [3531. Count Covered Buildings](solutions/3531.%20Count%20Covered%20Buildings/script.ts)
 1. № [3532. Path Existence Queries in a Graph I](solutions/3532.%20Path%20Existence%20Queries%20in%20a%20Graph%20I/script.ts)
 1. № [3534. Path Existence Queries in a Graph II](solutions/3534.%20Path%20Existence%20Queries%20in%20a%20Graph%20II/script.ts)
