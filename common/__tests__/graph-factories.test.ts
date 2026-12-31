@@ -3,17 +3,19 @@ import {
     DirectedWeightedGraph,
     UndirectedUnweightedGraph,
     UndirectedWeightedGraph
-} from "../Graph"
+} from '../Graph'
 import {
     directedUnweightedGraphFromEdges,
     directedWeightedGraphFromEdges,
     undirectedUnweightedGraphFromEdges,
     undirectedWeightedGraphFromEdges
-} from "../graph-factories"
+} from '../graph-factories'
 
 describe('Directed Weighted Graph From Edges', (): void => {
     it('Source node', (): void => {
-        const graph: DirectedWeightedGraph = directedWeightedGraphFromEdges([[1, 2, 3]])
+        const graph: DirectedWeightedGraph = directedWeightedGraphFromEdges([
+            [1, 2, 3]
+        ])
 
         const neighbours1: Map<number, number> = graph.getNeighbours(1)
         expect(neighbours1.size).toBe(1)
@@ -22,17 +24,20 @@ describe('Directed Weighted Graph From Edges', (): void => {
     })
 
     it('Destination node', (): void => {
-        const graph: DirectedWeightedGraph = directedWeightedGraphFromEdges([[1, 2, 3]])
+        const graph: DirectedWeightedGraph = directedWeightedGraphFromEdges([
+            [1, 2, 3]
+        ])
 
         const neighbours3: Map<number, number> = graph.getNeighbours(2)
         expect(neighbours3.size).toBe(0)
     })
 })
 
-
 describe('Directed Unweighted Graph From Edges', (): void => {
     it('Source node', (): void => {
-        const graph: DirectedUnweightedGraph = directedUnweightedGraphFromEdges([[1, 2]])
+        const graph: DirectedUnweightedGraph = directedUnweightedGraphFromEdges(
+            [[1, 2]]
+        )
 
         const neighbours1: Map<number, number> = graph.getNeighbours(1)
         expect(neighbours1.size).toBe(1)
@@ -41,7 +46,9 @@ describe('Directed Unweighted Graph From Edges', (): void => {
     })
 
     it('Destination node', (): void => {
-        const graph: DirectedUnweightedGraph = directedUnweightedGraphFromEdges([[1, 2]])
+        const graph: DirectedUnweightedGraph = directedUnweightedGraphFromEdges(
+            [[1, 2]]
+        )
 
         const neighbours2: Map<number, number> = graph.getNeighbours(2)
         expect(neighbours2.size).toBe(0)
@@ -50,7 +57,9 @@ describe('Directed Unweighted Graph From Edges', (): void => {
 
 describe('Undirected Weighted Graph From Edges', (): void => {
     it('Source node', (): void => {
-        const graph: UndirectedWeightedGraph = undirectedWeightedGraphFromEdges([[1, 2, 3]])
+        const graph: UndirectedWeightedGraph = undirectedWeightedGraphFromEdges(
+            [[1, 2, 3]]
+        )
 
         const neighbours1: Map<number, number> = graph.getNeighbours(1)
         expect(neighbours1.size).toBe(1)
@@ -59,7 +68,9 @@ describe('Undirected Weighted Graph From Edges', (): void => {
     })
 
     it('Destination node', (): void => {
-        const graph: UndirectedWeightedGraph = undirectedWeightedGraphFromEdges([[1, 2, 3]])
+        const graph: UndirectedWeightedGraph = undirectedWeightedGraphFromEdges(
+            [[1, 2, 3]]
+        )
 
         const neighbours3: Map<number, number> = graph.getNeighbours(2)
         expect(neighbours3.size).toBe(1)
@@ -68,7 +79,12 @@ describe('Undirected Weighted Graph From Edges', (): void => {
     })
 
     it('Middle node', (): void => {
-        const graph: UndirectedWeightedGraph = undirectedWeightedGraphFromEdges([[1, 2, 3], [2, 3, 4]])
+        const graph: UndirectedWeightedGraph = undirectedWeightedGraphFromEdges(
+            [
+                [1, 2, 3],
+                [2, 3, 4]
+            ]
+        )
 
         const neighbours2: Map<number, number> = graph.getNeighbours(2)
         expect(neighbours2.size).toBe(2)
@@ -79,10 +95,10 @@ describe('Undirected Weighted Graph From Edges', (): void => {
     })
 })
 
-
 describe('Undirected Unweighted Graph From Edges', (): void => {
     it('Source node', (): void => {
-        const graph: UndirectedUnweightedGraph = undirectedUnweightedGraphFromEdges([[1, 2]])
+        const graph: UndirectedUnweightedGraph =
+            undirectedUnweightedGraphFromEdges([[1, 2]])
 
         const neighbours1: Map<number, number> = graph.getNeighbours(1)
         expect(neighbours1.size).toBe(1)
@@ -91,7 +107,8 @@ describe('Undirected Unweighted Graph From Edges', (): void => {
     })
 
     it('Destination node', (): void => {
-        const graph: UndirectedUnweightedGraph = undirectedUnweightedGraphFromEdges([[1, 2]])
+        const graph: UndirectedUnweightedGraph =
+            undirectedUnweightedGraphFromEdges([[1, 2]])
 
         const neighbours3: Map<number, number> = graph.getNeighbours(2)
         expect(neighbours3.size).toBe(1)
@@ -100,7 +117,11 @@ describe('Undirected Unweighted Graph From Edges', (): void => {
     })
 
     it('Middle node', (): void => {
-        const graph: UndirectedUnweightedGraph = undirectedUnweightedGraphFromEdges([[1, 2], [2, 3]])
+        const graph: UndirectedUnweightedGraph =
+            undirectedUnweightedGraphFromEdges([
+                [1, 2],
+                [2, 3]
+            ])
 
         const neighbours1: Map<number, number> = graph.getNeighbours(1)
         expect(neighbours1.size).toBe(1)

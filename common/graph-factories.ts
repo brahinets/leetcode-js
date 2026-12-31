@@ -3,7 +3,7 @@ import {
     DirectedWeightedGraph,
     UndirectedUnweightedGraph,
     UndirectedWeightedGraph
-} from "./Graph"
+} from './Graph'
 
 export {
     directedWeightedGraphFromEdges,
@@ -12,7 +12,9 @@ export {
     undirectedUnweightedGraphFromEdges
 }
 
-function directedWeightedGraphFromEdges(edges: number[][]): DirectedWeightedGraph {
+function directedWeightedGraphFromEdges(
+    edges: number[][]
+): DirectedWeightedGraph {
     const graph: DirectedWeightedGraph = new DirectedWeightedGraph()
 
     for (const [from, to, weight] of edges) {
@@ -22,7 +24,9 @@ function directedWeightedGraphFromEdges(edges: number[][]): DirectedWeightedGrap
     return graph
 }
 
-function directedUnweightedGraphFromEdges(edges: number[][]): DirectedUnweightedGraph {
+function directedUnweightedGraphFromEdges(
+    edges: number[][]
+): DirectedUnweightedGraph {
     const graph: DirectedUnweightedGraph = new DirectedUnweightedGraph()
 
     for (const [from, to] of edges) {
@@ -32,7 +36,9 @@ function directedUnweightedGraphFromEdges(edges: number[][]): DirectedUnweighted
     return graph
 }
 
-function undirectedWeightedGraphFromEdges(edges: number[][]): UndirectedWeightedGraph {
+function undirectedWeightedGraphFromEdges(
+    edges: number[][]
+): UndirectedWeightedGraph {
     const graph: UndirectedWeightedGraph = new UndirectedWeightedGraph()
 
     for (const [from, to, weight] of edges) {
@@ -42,7 +48,9 @@ function undirectedWeightedGraphFromEdges(edges: number[][]): UndirectedWeighted
     return graph
 }
 
-function undirectedUnweightedGraphFromEdges(edges: number[][]): UndirectedUnweightedGraph {
+function undirectedUnweightedGraphFromEdges(
+    edges: number[][]
+): UndirectedUnweightedGraph {
     const graph: UndirectedUnweightedGraph = new UndirectedUnweightedGraph()
 
     for (const [from, to] of edges) {

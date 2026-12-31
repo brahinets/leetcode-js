@@ -1,4 +1,4 @@
-export {PriorityQueue}
+export { PriorityQueue }
 
 type CompareFn<T> = (a: T, b: T) => number
 
@@ -23,7 +23,7 @@ class PriorityQueue<T> {
     }
 
     private swap(i: number, j: number): void {
-        [this.heap[i], this.heap[j]] = [this.heap[j], this.heap[i]]
+        ;[this.heap[i], this.heap[j]] = [this.heap[j], this.heap[i]]
     }
 
     private siftUp(index: number): void {
@@ -43,7 +43,10 @@ class PriorityQueue<T> {
             let smallest: number = this.leftChild(index)
             const right: number = this.rightChild(index)
 
-            if (right < size && this.compare(this.heap[right], this.heap[smallest]) < 0) {
+            if (
+                right < size &&
+                this.compare(this.heap[right], this.heap[smallest]) < 0
+            ) {
                 smallest = right
             }
 

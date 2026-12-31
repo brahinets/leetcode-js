@@ -1,6 +1,6 @@
-import {arrayOfZeros} from "./array-factories"
+import { arrayOfZeros } from './array-factories'
 
-export {DisjointSetUnion}
+export { DisjointSetUnion }
 
 class DisjointSetUnion {
     private readonly parent: number[]

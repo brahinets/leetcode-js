@@ -1,6 +1,11 @@
-import {arrayOf} from "./array-factories"
+import { arrayOf } from './array-factories'
 
-export {DirectedWeightedGraph, DirectedUnweightedGraph, UndirectedWeightedGraph, UndirectedUnweightedGraph}
+export {
+    DirectedWeightedGraph,
+    DirectedUnweightedGraph,
+    UndirectedWeightedGraph,
+    UndirectedUnweightedGraph
+}
 
 abstract class Graph {
     protected readonly nodes: Map<number, Map<number, number>>
@@ -10,7 +15,8 @@ abstract class Graph {
     }
 
     addEdge(from: number, to: number, weight: number): void {
-        const toNode: Map<number, number> = this.nodes.get(from) ?? new Map<number, number>()
+        const toNode: Map<number, number> =
+            this.nodes.get(from) ?? new Map<number, number>()
         toNode.set(to, weight)
         this.nodes.set(from, toNode)
     }
@@ -64,7 +70,10 @@ abstract class Graph {
         for (let i: number = 0; i < nodesCount - 1; i++) {
             for (const [node, neighbours] of this.nodes) {
                 for (const [neighbour, distance] of neighbours) {
-                    if (dist[node] !== Number.MAX_VALUE && dist[node] + distance < dist[neighbour]) {
+                    if (
+                        dist[node] !== Number.MAX_VALUE &&
+                        dist[node] + distance < dist[neighbour]
+                    ) {
                         dist[neighbour] = dist[node] + distance
                     }
                 }

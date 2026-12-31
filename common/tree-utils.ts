@@ -1,13 +1,16 @@
-import {TreeNode} from "./TreeNode"
+import { TreeNode } from './TreeNode'
 
-export {treeToGraph, TreeNode}
-export {arrayToTree, treeToArray}
+export { treeToGraph, TreeNode }
+export { arrayToTree, treeToArray }
 
 function treeToGraph(root: TreeNode): Map<number, Set<number>> {
     return buildGraph(root, new Map<number, Set<number>>())
 }
 
-function buildGraph(node: TreeNode | null, graph: Map<number, Set<number>>): Map<number, Set<number>> {
+function buildGraph(
+    node: TreeNode | null,
+    graph: Map<number, Set<number>>
+): Map<number, Set<number>> {
     if (!node) {
         return graph
     }
@@ -26,7 +29,11 @@ function buildGraph(node: TreeNode | null, graph: Map<number, Set<number>>): Map
     return graph
 }
 
-function addNeighbour(graph: Map<number, Set<number>>, first: TreeNode, second: TreeNode): void {
+function addNeighbour(
+    graph: Map<number, Set<number>>,
+    first: TreeNode,
+    second: TreeNode
+): void {
     if (!graph.has(first.val)) {
         graph.set(first.val, new Set<number>())
     }

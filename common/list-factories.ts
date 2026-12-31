@@ -1,6 +1,6 @@
-import {ListNode} from "./ListNode"
+import { ListNode } from './ListNode'
 
-export {linkedListOf}
+export { linkedListOf }
 
 function linkedListOf(...values: number[]): ListNode | null {
     if (values.length === 0) {

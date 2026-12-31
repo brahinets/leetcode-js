@@ -2,7 +2,7 @@ export { matrixOf, matrixOfZeros, matrixOfEmptyStrings }
 export { arrayOf, arrayOfZeros }
 
 function matrixOfEmptyStrings(rows: number, cols: number): string[][] {
-    return matrixOf("", rows, cols)
+    return matrixOf('', rows, cols)
 }
 
 function matrixOfZeros(rows: number, cols: number): number[][] {
@@ -24,7 +24,7 @@ function arrayOfZeros(size: number): number[] {
 }
 
 function arrayOf<Type>(val: Type, size: number): Type[] {
-    if (typeof val !== "object" && typeof val !== "function") {
+    if (typeof val !== 'object' && typeof val !== 'function') {
         return Array(size).fill(val)
     }
 
@@ -36,4 +36,3 @@ function arrayOf<Type>(val: Type, size: number): Type[] {
 
     return array
 }
-
