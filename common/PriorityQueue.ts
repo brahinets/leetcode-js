@@ -32,6 +32,7 @@ class PriorityQueue<T> {
             if (this.compare(this.heap[index], this.heap[parentIndex]) >= 0) {
                 break
             }
+
             this.swap(index, parentIndex)
             index = parentIndex
         }

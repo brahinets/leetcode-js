@@ -37,11 +37,13 @@ function addNeighbour(
     if (!graph.has(first.val)) {
         graph.set(first.val, new Set<number>())
     }
+
     graph.get(first.val)!.add(second.val)
 
     if (!graph.has(second.val)) {
         graph.set(second.val, new Set<number>())
     }
+
     graph.get(second.val)!.add(first.val)
 }
 
