@@ -23,4 +23,14 @@ module.exports = [
             'semi': ['error', 'never'],
         },
     },
+    {
+        files: ['common/**/*.ts'],
+        rules: {
+            'quotes': ['error', 'single'],
+            'curly': ['error', 'all'],
+            'prefer-const': 'error',
+            'no-var': 'error',
+            '@typescript-eslint/explicit-function-return-type': 'error',
+        },
+    },
 ];
